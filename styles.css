@@ -231,6 +231,9 @@ html.loading{overflow:hidden;animation:unlock .01s 2.4s forwards}
 .specs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .specs li{display:flex;align-items:center;gap:.6em;padding:.6em .8em;border-radius:14px;background:var(--marfil);border:1px solid var(--linea);font-weight:700;font-size:.85rem}
 .specs .ic{color:var(--trebol);width:1.5em;height:1.5em}
+.specs--mas{display:flex;flex-wrap:wrap;gap:6px;margin-top:-6px}
+.specs--mas li{padding:.35em .7em;border-radius:999px;font-size:.78rem}
+.specs--mas .ic{width:1.15em;height:1.15em}
 .casa__note{font:italic 400 1.1rem var(--f-display);color:var(--trebol)}
 .casa__cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:6px}
 .tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;transform-style:preserve-3d}
